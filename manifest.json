@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "微信文章标题链接复制",
+  "version": "1.1",
+  "description": "微信文章页面右上角自动显示复制按钮，一键复制标题+链接",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://mp.weixin.qq.com/s/*"],  // 仅匹配微信文章页面
+      "js": ["content.js"],
+      "css": []  // 样式直接写在脚本里，无需额外CSS文件
+    }
+  ],
+  "permissions": ["clipboardWrite"],
+  "host_permissions": ["https://mp.weixin.qq.com/s/*"]
+}
